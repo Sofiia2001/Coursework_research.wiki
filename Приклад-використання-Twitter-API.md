@@ -1,4 +1,5 @@
-`def get_user_friends(consumer_key, consumer_secret, access_token, access_token_secret, user):
+`
+def get_user_friends(consumer_key, consumer_secret, access_token, access_token_secret, user):
     auth = tweepy.OAuthHandler(consumer_key, consumer_secret)
     auth.set_access_token(access_token, access_token_secret)
 
